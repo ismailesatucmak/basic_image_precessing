@@ -1,0 +1,32 @@
+============================================================
+  GÖRÜNTÜ İŞLEME WEB UYGULAMASI — KURULUM VE ÇALIŞTIRMA
+============================================================
+
+GEREKSINIMLER
+-------------
+- Python 3.9 veya üzeri
+  İndir: https://www.python.org/downloads/
+  (Kurulum sırasında "Add Python to PATH" kutusunu işaretle!)
+
+
+ADIM 1 — Bağımlılıkları Yükle
+------------------------------
+Terminal / Komut İstemi'ni bu klasörde aç ve şunu çalıştır:
+
+  pip install -r requirements.txt
+
+
+ADIM 2 — Uygulamayı Başlat
+---------------------------
+  python app.py
+
+
+ADIM 3 — Tarayıcıda Aç
+-----------------------
+  http://localhost:5000
+
+
+NOT
+---
+- Her kullanımda "python app.py" komutunu çalıştırman gerekir.
+- Tkinter masaüstü sürümü için: python main.py

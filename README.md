@@ -2,6 +2,8 @@
 
 A web-based image processing application where **19 algorithms are implemented from scratch** using only NumPy — no OpenCV filters, no scikit-image, no shortcuts. Every convolution, every color space conversion, every morphological operation is written at the pixel/matrix level.
 
+> **Türkçe özet:** 19 temel görüntü işleme yöntemini hazır filtre kullanmadan, yalnızca NumPy ile uygulayan web tabanlı bir projedir. Yöntemlerin matematiksel açıklamaları [`anlatim.md`](anlatim.md) dosyasındadır.
+
 ## Features
 
 | # | Operation | Parameters |
@@ -48,9 +50,11 @@ All algorithms in `algoritmalar.py` are built purely from NumPy arrays, loops, a
 
 ## Getting Started
 
-**1. Install dependencies**
+**1. Clone the repository and install dependencies**
 
 ```bash
+git clone https://github.com/ismailesatucmak/basic_image_precessing.git
+cd basic_image_precessing
 pip install -r requirements.txt
 ```
 
@@ -81,7 +85,7 @@ Standard test images are included in `standard_test_images/` (lena, baboon, came
 ## Project Structure
 
 ```
-basic_image_processing/
+basic_image_precessing/
 ├── app.py                  # Flask server + operation dispatcher
 ├── algoritmalar.py         # All 19 image processing algorithms (NumPy only)
 ├── requirements.txt
@@ -105,3 +109,5 @@ flask>=3.0
 ## Algorithm Documentation
 
 See [`anlatim.md`](anlatim.md) for detailed Turkish-language documentation covering the mathematical background of every algorithm, parameter effects, and implementation notes.
+
+**Author:** [İsmail Esat Uçmak](https://github.com/ismailesatucmak)

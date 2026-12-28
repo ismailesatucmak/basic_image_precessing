@@ -110,4 +110,8 @@ flask>=3.0
 
 See [`anlatim.md`](anlatim.md) for detailed Turkish-language documentation covering the mathematical background of every algorithm, parameter effects, and implementation notes.
 
+## License
+
+Released under the [MIT](LICENSE) license. The sample images in `standard_test_images` are not covered by this license; they belong to their respective owners.
+
 **Author:** [İsmail Esat Uçmak](https://github.com/ismailesatucmak)
